@@ -1,0 +1,1357 @@
+<dm-product-finder
+  logo-src="https://definemedia.de/media/pages/lp/produktfinder/88fa980267-1796661710/define-media-schwarz.png"
+  contact-email="sales@definemedia">
+</dm-product-finder>
+
+<script>
+(() => {
+  "use strict";
+
+  if (customElements.get("dm-product-finder")) return;
+
+  const DEFAULT_LOGO_SRC =
+    "https://definemedia.de/media/pages/lp/produktfinder/88fa980267-1796661710/define-media-schwarz.png";
+
+  const PRODUCTS = [
+    {
+      id: "C1",
+      name: "Expand-Advertorial",
+      billingModels: ["TKP", "CPE"],
+      description: `Das Expand-Advertorial eignet sich ideal für Omnichannel-Kampagnen, die Markenbekanntheit mit konkreten Kaufimpulsen verbinden. Über integrierte Button-Module und einen Store Locator lassen sich Nutzerinnen und Nutzer gezielt zu Produkten, Angeboten und Verkaufsstellen am Point of Sale führen. Gleichzeitig schaffen Herografiken, Videos und weitere Branding-Module eine aufmerksamkeitsstarke Markenwelt. Für vertiefende Informationen können zusätzliche Deep-Dive-Inhalte eingebunden werden.
+
+Das Format kombiniert die Glaubwürdigkeit einer nativen In-Read-Platzierung mit einem flexibel gestaltbaren, multimedialen Expand-Bereich, der sich nach der Nutzerinteraktion direkt unter dem Teaser öffnet. Neben Texten, Visuals, Videos, Bildergalerien und Social-Links lassen sich auch frei gestaltbare iFrame-Module integrieren. So entstehen individuelle Content-Erlebnisse ohne Medienbruch.
+
+Die Ausspielung erfolgt auf exklusiven Premium-Werbeplätzen in unserem hochwertigen Premium-Publishernetzwerk. Unser Creative Service ist immer inklusive und übernimmt auf Wunsch die Werbemittelkreation.`,
+      preview: "https://short.conative.de/izC1goeYCwRE4MXoycBbBt.html",
+      specs: "https://definemedia.de/lp/tech-specs/techspecs_advertorial_defineconative.pdf",
+      image: "https://definemedia.de/media/pages/lp/produktfinder/a73e59f200-1796659708/c1_advertorial.png"
+    },
+    {
+      id: "C2",
+      name: "Direct Clickout",
+      billingModels: ["TKP", "CPC"],
+      description: `Das Direct Clickout eignet sich besonders für Kampagnen mit einem klaren Traffic-, Abverkaufs- oder Angebotsziel. Es bringt Marken und Produkte direkt zu den relevanten Zielgruppen und leitet interessierte Nutzerinnen und Nutzer ohne Umwege auf die gewünschte Landingpage.
+
+Dafür kombiniert das native In-Read-Format einen aufmerksamkeitsstarken Bild-Text-Teaser mit einer direkten Weiterleitung. Die reduzierte Formatmechanik sorgt für eine klare Botschaft und einen fokussierten Klickimpuls.
+
+Die Ausspielung erfolgt auf exklusiven Premium-Werbeplätzen in unserem hochwertigen Premium-Publishernetzwerk. Unser Creative Service ist immer inklusive und übernimmt auf Wunsch die Werbemittelkreation.`,
+      preview: "https://short.conative.de/1aYiypYqY7QC2S6Ae2QmB6.html",
+      specs: "https://definemedia.de/lp/tech-specs/techspecs_directclickout_defineconative.pdf",
+      image: "https://definemedia.de/media/pages/lp/produktfinder/60ac51daf0-1796659661/c2_dco.png"
+    },
+    {
+      id: "C3",
+      name: "Carousel Ad",
+      billingModels: ["TKP", "CPI"],
+      description: `Das Carousel Ad eignet sich ideal, um Produktvarianten, unterschiedliche Markenbotschaften oder zusammenhängende Themen entlang der Customer Journey zu präsentieren. Durch interaktives Storytelling werden Nutzerinnen und Nutzer aktiviert und können Inhalte Schritt für Schritt entdecken.
+
+Das native In-Read-Format kombiniert mehrere Bild-Text-Elemente in einem interaktiven Slider. Die einzelnen Motive lassen sich individuell gestalten und per Wischbewegung durchblättern. So entstehen abwechslungsreiche Produkt- und Markenpräsentationen mit mehreren aufeinander abgestimmten Botschaften.
+
+Die Ausspielung erfolgt auf exklusiven Premium-Werbeplätzen in unserem hochwertigen Premium-Publishernetzwerk. Unser Creative Service ist immer inklusive und übernimmt auf Wunsch die Werbemittelkreation.`,
+      preview: "https://short.conative.de/8tRubMSE5Hfuk3eRd8YLk9.html",
+      specs: "https://definemedia.de/lp/tech-specs/techspecs_carouselad_defineconative.pdf",
+      image: "https://definemedia.de/media/pages/lp/produktfinder/3b4774e140-1796659662/c3_carousel-ad.png"
+    },
+    {
+      id: "C41",
+      name: "Video Autoplay Clickout",
+      billingModels: ["TKP", "CPCV"],
+      description: `Das Video Autoplay Clickout eignet sich besonders für Kampagnen, die Bewegtbildreichweite mit gezielter Trafficgenerierung verbinden möchten. Es schafft Aufmerksamkeit durch automatisch startende Videos und führt interessierte Nutzerinnen und Nutzer direkt auf die gewünschte Landingpage.
+
+Das Outstream-Format spielt das Video automatisch im sichtbaren Bereich aus und ergänzt es um einen nativen Text-Teaser sowie einen Outclick-Button. So verbindet es eine aufmerksamkeitsstarke Markeninszenierung mit einer direkten Weiterleitungsmöglichkeit.
+
+Die Ausspielung erfolgt auf exklusiven Premium-Werbeplätzen in unserem hochwertigen Premium-Publishernetzwerk. Unser Creative Service ist immer inklusive und übernimmt auf Wunsch die Werbemittelkreation.`,
+      preview: "https://short.conative.de/hSYc4Zq6z6mTWjS9bVWinv.html",
+      specs: "https://definemedia.de/lp/tech-specs/techspecs_videoautoplayclickout_defineconative.pdf",
+      image: "https://definemedia.de/media/pages/lp/produktfinder/0d0545b985-1796659661/c4_va-clickout.png"
+    },
+    {
+      id: "C42",
+      name: "Video Autoplay Expand",
+      billingModels: ["TKP", "CPCV"],
+      description: `Der Video Autoplay Expand eignet sich besonders für aufmerksamkeitsstarke Branding-, Awareness- und Engagement-Kampagnen, die Bewegtbild mit weiterführenden Markeninhalten verbinden. Das Format schafft einen emotionalen Einstieg und bietet anschließend viel Raum, um Produkte, Services und Markenwelten erlebbar zu machen.
+
+Das Video startet automatisch im sichtbaren Bereich. Nach der Nutzerinteraktion öffnet sich direkt unter dem Teaser ein multimedialer Expand-Bereich. Dieser lässt sich flexibel mit den Modulen des Expand-Advertorials gestalten: von Videos, Herografiken und Bildergalerien über Texte und Social-Links bis hin zu Store Locator und weiteren interaktiven Elementen.
+
+Die Ausspielung erfolgt auf exklusiven Premium-Werbeplätzen in unserem hochwertigen Premium-Publishernetzwerk. Unser Creative Service ist immer inklusive und übernimmt auf Wunsch die Werbemittelkreation.`,
+      preview: "https://short.conative.de/dtvhAenQK6xLWt1jwkpmc7.html",
+      specs: "https://definemedia.de/lp/tech-specs/techspecs_videoautoplayexpand_defineconative.pdf",
+      image: "https://definemedia.de/media/pages/lp/produktfinder/3aaae872f2-1796659661/c42_va-expand.png"
+    },
+    {
+      id: "C5",
+      name: "Podcast Distribution Ad",
+      billingModels: ["CPI"],
+      description: `Das Podcast Distribution Ad eignet sich ideal, um die Reichweite Ihres Corporate Podcasts auszubauen und neue Hörerinnen und Hörer im thematisch passenden redaktionellen Umfeld zu erreichen. Sie macht Audio-Content im Open Web sichtbar und schafft zusätzliche Touchpoints für Ihre Marke.
+
+Ein nutzerinitiierter Audio-Teaser weckt Interesse und ermöglicht den direkten Start der Wiedergabe. Anschließend öffnet sich ein Expand-Bereich mit direkten Verlinkungen zu gängigen Podcast-Plattformen. So lassen sich Reichweitenaufbau, Audio-Erlebnis und gezielte Weiterleitung miteinander verbinden.
+
+Die Ausspielung erfolgt auf exklusiven Premium-Werbeplätzen in unserem hochwertigen Premium-Publishernetzwerk. Unser Creative Service ist immer inklusive und übernimmt auf Wunsch die Werbemittelkreation.`,
+      preview: "https://short.conative.de/dRg1LkE2j3TS5UzvkmK39Y.html",
+      specs: "https://definemedia.de/lp/tech-specs/techspecs_podcastdistributionad_defineconative.pdf",
+      image: "https://definemedia.de/media/pages/lp/produktfinder/333e3c456f-1796659661/c5_podcast-distribution-ad.png"
+    },
+    {
+      id: "S1",
+      name: "Inspire Ad",
+      billingModels: ["TKP", "CPE"],
+      description: `Das Inspire Ad eignet sich für groß angelegte Branding- und Awareness-Kampagnen, bei denen Markenbotschaften besonders eindrucksvoll inszeniert und mit vertiefenden Inhalten kombiniert werden sollen. Es schafft eine individuelle Markenwelt, die Aufmerksamkeit erzeugt und Nutzerinnen und Nutzer zur aktiven Auseinandersetzung einlädt.
+
+Nach der Interaktion mit dem Bild-Text-Teaser öffnet sich ein großformatiger, multimedialer Bereich im Corporate Design. Dieser lässt sich flexibel mit Bildern, Videos, Galerien, Social Content, Store Locator und weiteren interaktiven Modulen gestalten. So verbindet das Format einen plakativen Markenauftritt mit vielseitigen Content-Erlebnissen.
+
+Die Ausspielung erfolgt auf exklusiven Premium-Werbeplätzen in unserem hochwertigen Premium-Publishernetzwerk. Unser Creative Service ist immer inklusive und übernimmt auf Wunsch die Werbemittelkreation.`,
+      preview: "https://short.conative.de/f6KA4NouThonQVEmcEAEh5.html",
+      specs: "https://definemedia.de/lp/tech-specs/techspecs_inspiread_definestage.pdf",
+      image: "https://definemedia.de/media/pages/lp/produktfinder/7f5be2654b-1796659662/s1_inspire-ad.png"
+    },
+    {
+      id: "S2",
+      name: "Discover Ad",
+      billingModels: ["TKP", "CPC"],
+      description: `Das Discover Ad eignet sich ideal, um mehrere Produktvorteile, Markenbotschaften oder Angebotswelten dynamisch zu präsentieren und interessierte Nutzerinnen und Nutzer gezielt zur nächsten Aktion zu führen. Es verbindet visuelle Abwechslung mit einem klaren Klickimpuls und unterstützt sowohl Awareness- als auch Traffic-Ziele.
+
+Das großformatige In-Read-Format kombiniert automatisch wechselnde, gebrandete Visuals und Texte mit einem integrierten Outclick-Button. So werden unterschiedliche Botschaften in einem aufmerksamkeitsstarken Slider zusammengeführt und direkt mit einer Weiterleitung auf die gewünschte Landingpage verknüpft.
+
+Die Ausspielung erfolgt auf exklusiven Premium-Werbeplätzen in unserem hochwertigen Premium-Publishernetzwerk. Unser Creative Service ist immer inklusive und übernimmt auf Wunsch die Werbemittelkreation.`,
+      preview: "https://short.conative.de/iXw8sPfnbk5z9SkHQHhNrZ.html",
+      specs: "https://definemedia.de/lp/tech-specs/techspecs_discoverad_definestage.pdf",
+      image: "https://definemedia.de/media/pages/lp/produktfinder/451b23d3d7-1796659662/s2_discover-ad.png"
+    },
+    {
+      id: "S3",
+      name: "Carousel Story",
+      billingModels: ["TKP", "CPC", "CPI"],
+      description: `Die Carousel Story eignet sich besonders für emotionales Marken-Storytelling, aufmerksamkeitsstarke Produktinszenierungen und visuelle Kampagnen, die Nutzerinnen und Nutzer aktiv einbeziehen möchten. Mehrere Motive lassen sich zu einer zusammenhängenden Geschichte oder einer interaktiven Produktreise verbinden.
+
+Das großformatige In-Read-Format setzt auf visuelles Storytelling zum Durchswipen. Die einzelnen Motive können individuell gestaltet und dramaturgisch aufeinander abgestimmt werden. So entsteht ein interaktives Markenerlebnis, das hochwertige Sichtkontakte schafft und die Auseinandersetzung mit der Marke fördert.
+
+Die Ausspielung erfolgt auf exklusiven Premium-Werbeplätzen in unserem hochwertigen Premium-Publishernetzwerk. Unser Creative Service ist immer inklusive und übernimmt auf Wunsch die Werbemittelkreation.`,
+      preview: "https://short.conative.de/rfc67aXf3Yr6STStBTsKru.html",
+      specs: "https://definemedia.de/lp/tech-specs/techspecs_carouselstory_definestage.pdf",
+      image: "https://definemedia.de/media/pages/lp/produktfinder/9b65ffd983-1796659662/s3_carousel-story.png"
+    },
+    {
+      id: "S4",
+      name: "Video Story",
+      billingModels: ["TKP", "CPSV"],
+      description: `Die Video Story eignet sich ideal, um vertikalen Social-Video-Content über die bekannten Walled Gardens hinaus im Open Web zu verbreiten. Sie ermöglicht zusätzliche Videoreichweite, generiert qualifizierte Videostarts und verlängert die Sichtbarkeit bestehender Social-Kampagnen.
+
+Das Format spielt hochformatige Videos im Full-Screen-Erlebnis aus. Nutzerinnen und Nutzer starten die Wiedergabe per Click-to-Watch. Ergänzt wird das Video durch einen Text-Teaser und eine integrierte Weiterleitungsmöglichkeit.
+
+Die Ausspielung erfolgt auf exklusiven Premium-Werbeplätzen in unserem hochwertigen Premium-Publishernetzwerk. Unser Creative Service ist immer inklusive und übernimmt auf Wunsch die Werbemittelkreation.`,
+      preview: "https://short.conative.de/fnPqgL7CMCvR5bMAWDBYR3.html",
+      specs: "https://definemedia.de/lp/tech-specs/techspecs_videostory_definestage.pdf",
+      image: "https://definemedia.de/media/pages/lp/produktfinder/de57593292-1796659661/s4_video-story.png"
+    },
+    {
+      id: "S5",
+      name: "Custom Unit",
+      billingModels: ["TKP", "CPI"],
+      description: `Die Custom Unit eignet sich besonders für Produkt- und Angebotskommunikation in der Bedarfsfindungsphase. Sie macht unterschiedliche Produktvarianten und Kaufmotive erlebbar und verbindet die gezielte Produktpräsentation mit individuellen Markenbotschaften.
+
+Das interaktive Format kombiniert eine Produktgalerie mit einer dynamischen Brandingfläche. Durch die Interaktion mit dem Produktslider verändert sich die begleitende Fläche und kann beispielsweise ein Video, einen Store Locator, weitere Visuals oder eine Detailgalerie anzeigen. So entsteht ein individuelles Markenerlebnis, das sich flexibel an die jeweilige Kampagnenbotschaft anpassen lässt.
+
+Die Ausspielung erfolgt auf exklusiven Premium-Werbeplätzen in unserem hochwertigen Premium-Publishernetzwerk. Unser Creative Service ist immer inklusive und übernimmt auf Wunsch die Werbemittelkreation.`,
+      preview: "https://short.conative.de/2SsrSj5gBo8WbSQ5bbeJF3.html",
+      specs: "https://definemedia.de/lp/tech-specs/techspecs_customunit_definestage.pdf",
+      image: "https://definemedia.de/media/pages/lp/produktfinder/d3e0cde882-1796659908/s5_custom-unit.png"
+    },
+    {
+      id: "S6",
+      name: "Showroom Ad",
+      billingModels: ["TKP", "CPC", "CPI"],
+      description: `Die Showroom Ad eignet sich ideal, um Marken, Produktwelten und Angebote aufmerksamkeitsstark zu präsentieren und Nutzerinnen und Nutzer interaktiv durch das eigene Portfolio zu führen. Sie schafft ein digitales Schaufenster, das unterschiedliche Themenbereiche erlebbar macht und gezielte Weiterleitungen ermöglicht.
+
+Das großformatige Werbeformat bietet eine individuell gestaltbare Präsentationsfläche mit interaktiven Buttons. Darüber können Nutzerinnen und Nutzer verschiedene Themenwelten, Angebote oder Produktbereiche entdecken und anschließend direkt auf die passende Landingpage gelangen. So verbindet die Showroom Ad Branding, Interaktion und Trafficgenerierung in einem Format.
+
+Die Ausspielung erfolgt auf exklusiven Premium-Werbeplätzen in unserem hochwertigen Premium-Publishernetzwerk. Unser Creative Service ist immer inklusive und übernimmt auf Wunsch die Werbemittelkreation.`,
+      preview: "https://short.conative.de/npE68y4To4MQ8J7fA11cto.html",
+      specs: "https://definemedia.de/lp/tech-specs/techspecs_showroomad_definestage.pdf",
+      image: "https://definemedia.de/media/pages/lp/produktfinder/abfb886eef-1796659927/s6_showroom-ad.png"
+    },
+    {
+      id: "F1",
+      name: "Flexpand",
+      billingModels: ["TKP", "CPE"],
+      description: `Das Flexpand eignet sich besonders für individuelle Branding-Kampagnen, die eine starke visuelle Markeninszenierung mit interaktiven Inhalten verbinden möchten. Es bietet maximale kreative Freiheit, um Markenbotschaften aufmerksamkeitsstark und zielgruppengerecht im redaktionellen Umfeld zu platzieren.
+
+Ein nativer Teaser öffnet sich nach der Nutzerinteraktion zu einem vollständig frei gestaltbaren, gebrandeten Expand-Bereich. Design, Content und interaktive Elemente lassen sich individuell an die jeweilige Kampagne anpassen. So entsteht ein nahtloses Markenerlebnis ohne Medienbruch, das vielfältige Möglichkeiten für kreative Inszenierungen bietet.
+
+Die Ausspielung erfolgt auf exklusiven Premium-Werbeplätzen in unserem hochwertigen Premium-Publishernetzwerk. Unser Creative Service ist immer inklusive und übernimmt auf Wunsch die Werbemittelkreation.`,
+      preview: "https://definemedia.de/de/generic-preview?conative-adpreview=creative&playoutsys=conative_plus&pc=22276&ts=1757598218554",
+      specs: "https://definemedia.de/lp/tech-specs/techspecs_flexpand_define.pdf",
+      image: "https://definemedia.de/media/pages/lp/produktfinder/861fa8c789-1796659662/f1_flexpand.png"
+    }
+  ];
+
+  const PRODUCT_IDS = PRODUCTS.map((product) => product.id);
+
+  /*
+   * Jede Produktzuordnung erzeugt einen Punkt.
+   * Ausschlüsse sind harte Filter.
+   * Bei gleicher Punktzahl haben Q4, Q3, Q2 und anschließend Q1 Vorrang.
+   */
+  const QUESTION_WEIGHTS = {
+    Q1: 1,
+    Q2: 1,
+    Q3: 1,
+    Q4: 1
+  };
+
+  const QUESTIONS = [
+    {
+      id: "Q1",
+      text: "Was soll die Kampagne erreichen?",
+      multiple: true,
+      answers: [
+        {
+          id: "A11",
+          label: "Awareness & Reichweite",
+          products: ["C1", "C3", "C41", "C42", "C5", "S1", "S2", "S3", "S4", "S6", "F1"]
+        },
+        {
+          id: "A12",
+          label: "Traffic & Landingpage-Besuche",
+          products: ["C2", "C41", "S2"]
+        },
+        {
+          id: "A13",
+          label: "Interaktion mit Produkten oder Inhalten",
+          products: ["C1", "C3", "C42", "C5", "S1", "S3", "S4", "S5", "S6", "F1"]
+        }
+      ]
+    },
+    {
+      id: "Q2",
+      text: "Welcher KPI steht im Vordergrund?",
+      multiple: false,
+      answers: [
+        {
+          id: "A21",
+          label: "Sichtkontakte",
+          products: ["C1", "C3", "C41", "C42", "S1", "S2", "S3", "S4", "S6", "F1"]
+        },
+        {
+          id: "A22",
+          label: "Engagement im Werbemittel",
+          products: ["C1", "C3", "C42", "C5", "S1", "S3", "S4", "S5", "S6", "F1"]
+        },
+        {
+          id: "A23",
+          label: "Verweildauer",
+          products: ["C1", "C42", "S1"]
+        },
+        {
+          id: "A24",
+          label: "Outclicks",
+          products: ["C2", "C41", "S2"]
+        },
+        {
+          id: "A25",
+          label: "Video Views",
+          products: ["C41", "C42", "S4"]
+        }
+      ]
+    },
+    {
+      id: "Q3",
+      text: "Welche Darstellung bevorzugen Sie?",
+      multiple: false,
+      answers: [
+        {
+          id: "A31",
+          label: "Bildgewaltig und aufmerksamkeitsstark",
+          products: ["S1", "S2", "S3", "S4", "S5", "S6", "F1"],
+          exclude: ["C2"]
+        },
+        {
+          id: "A32",
+          label: "Informativ und unaufdringlich",
+          products: ["C1", "C2", "C3", "C41", "C42", "C5"],
+          exclude: ["S4", "S6"]
+        },
+        {
+          id: "A33",
+          label: "Beides ist mir wichtig",
+          products: ["C1", "F1"]
+        }
+      ]
+    },
+    {
+      id: "Q4",
+      text: "Welches Visual soll im Teaser eingesetzt werden?",
+      multiple: false,
+      answers: [
+        {
+          id: "A41",
+          label: "Bild",
+          products: ["C1", "C2", "S1", "F1"]
+        },
+        {
+          id: "A42",
+          label: "Bildergalerie / Slideshow",
+          products: ["C3", "S2", "S3", "S6"]
+        },
+        {
+          id: "A44",
+          label: "Video",
+          products: ["C41", "C42", "S4"],
+          only: ["C41", "C42", "S4"]
+        },
+        {
+          id: "A45",
+          label: "Podcast-Teaser",
+          products: ["C5"],
+          only: ["C5"]
+        }
+      ]
+    }
+  ];
+
+  const escapeMap = {
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#039;"
+  };
+
+  const escapeHTML = (value) =>
+    String(value).replace(/[&<>"']/g, (character) => escapeMap[character]);
+
+  const paragraphs = (text) =>
+    text
+      .trim()
+      .split(/\n\s*\n/)
+      .map((paragraph) => `<p>${escapeHTML(paragraph.replace(/\s*\n\s*/g, " "))}</p>`)
+      .join("");
+
+  const styles = `
+    :host {
+      display: block;
+      width: 100%;
+    }
+
+    .finder,
+    .finder * {
+      box-sizing: border-box;
+    }
+
+    .finder {
+      --dm-bg: #F7F6F2;
+      --dm-coral: #F7403A;
+      --dm-blue: #CCE0EA;
+      --dm-slate: #8497B0;
+      --dm-pink: #F7B4B0;
+      --dm-red: #F71717;
+      --dm-white: #FFFFFF;
+      --dm-black: #000000;
+      --dm-green: #66DDBB;
+
+      --dm-radius-large: 28px;
+      --dm-radius-medium: 18px;
+      --dm-radius-small: 10px;
+      --dm-radius-pill: 999px;
+
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: clamp(18px, 4vw, 64px);
+      overflow: hidden;
+      color: var(--dm-black);
+      background: var(--dm-bg);
+      font-family: var(
+        --dm-font-family,
+        "Avenir Next LT Pro",
+        "Avenir Next",
+        Avenir,
+        Helvetica,
+        Arial,
+        sans-serif
+      );
+      font-weight: 700;
+      line-height: 1.42;
+    }
+
+    button,
+    a {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid var(--dm-green);
+      outline-offset: 4px;
+    }
+
+    .topbar {
+      display: grid;
+      grid-template-columns: auto minmax(240px, 1fr);
+      gap: 24px;
+      align-items: center;
+      padding-bottom: 24px;
+      border-bottom: 2px solid var(--dm-black);
+    }
+
+    .brand-area {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-logo {
+      display: block;
+      width: min(196px, 48vw);
+      height: 44px;
+      object-fit: contain;
+      object-position: left center;
+    }
+
+    .brand-divider {
+      width: 2px;
+      height: 30px;
+      background: var(--dm-black);
+    }
+
+    .brand-label,
+    .eyebrow,
+    .progress-label,
+    .result-rank {
+      margin: 0;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+
+    .progress-area {
+      min-width: 0;
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 9px;
+    }
+
+    .progress-track {
+      position: relative;
+      height: 9px;
+      overflow: hidden;
+      border-radius: var(--dm-radius-pill);
+      background: var(--dm-blue);
+    }
+
+    .progress-value {
+      position: absolute;
+      inset: 0 auto 0 0;
+      border-radius: var(--dm-radius-pill);
+      background: var(--dm-coral);
+      transition: width 300ms ease;
+    }
+
+    .step-list {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 11px;
+    }
+
+    .step {
+      display: grid;
+      width: 27px;
+      height: 27px;
+      place-items: center;
+      border: 2px solid var(--dm-black);
+      border-radius: 50%;
+      background: var(--dm-bg);
+      font-size: 0.78rem;
+      transition: transform 220ms ease, background 220ms ease;
+    }
+
+    .step.is-done {
+      background: var(--dm-green);
+    }
+
+    .step.is-current {
+      color: var(--dm-white);
+      background: var(--dm-black);
+      transform: scale(1.12);
+    }
+
+    .question-panel,
+    .results-hero {
+      margin-top: clamp(28px, 5vw, 58px);
+      padding: clamp(24px, 5vw, 60px);
+      border: 2px solid var(--dm-black);
+      border-radius: var(--dm-radius-large);
+      background: var(--dm-white);
+      box-shadow: 10px 10px 0 var(--dm-pink);
+      animation: dm-slide-up 420ms ease both;
+    }
+
+    .question-panel .eyebrow,
+    .results-hero .eyebrow,
+    .result-rank {
+      color: var(--dm-coral);
+    }
+
+    .question-panel h1,
+    .results-hero h1 {
+      max-width: 860px;
+      margin: 12px 0 14px;
+      font-size: clamp(2rem, 5vw, 4.55rem);
+      line-height: 0.98;
+      letter-spacing: -0.055em;
+    }
+
+    .intro-copy {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(1rem, 1.8vw, 1.2rem);
+    }
+
+    .answer-list {
+      display: grid;
+      gap: 12px;
+      margin-top: clamp(28px, 4vw, 42px);
+    }
+
+    .answer-option {
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr) auto;
+      gap: 16px;
+      align-items: center;
+      width: 100%;
+      min-height: 74px;
+      padding: 17px 18px;
+      color: var(--dm-black);
+      text-align: left;
+      border: 2px solid var(--dm-black);
+      border-radius: var(--dm-radius-medium);
+      background: var(--dm-white);
+      transition:
+        transform 180ms ease,
+        box-shadow 180ms ease,
+        background 180ms ease;
+    }
+
+    .answer-option:hover {
+      background: var(--dm-blue);
+      transform: translate(-3px, -3px);
+      box-shadow: 5px 5px 0 var(--dm-black);
+    }
+
+    .answer-option[aria-checked="true"] {
+      background: var(--dm-blue);
+      transform: translate(-4px, -4px);
+      box-shadow: 7px 7px 0 var(--dm-black);
+    }
+
+    .choice-mark {
+      display: grid;
+      width: 24px;
+      height: 24px;
+      place-items: center;
+      border: 2px solid var(--dm-black);
+      border-radius: 50%;
+      background: var(--dm-white);
+    }
+
+    .is-multiple .choice-mark {
+      border-radius: var(--dm-radius-small);
+    }
+
+    .choice-mark::after {
+      width: 10px;
+      height: 10px;
+      content: "";
+      border-radius: 50%;
+      background: var(--dm-black);
+      opacity: 0;
+      transform: scale(0);
+      transition: transform 170ms ease, opacity 170ms ease;
+    }
+
+    .answer-option[aria-checked="true"] .choice-mark::after {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .choice-text {
+      font-size: clamp(1rem, 2vw, 1.22rem);
+      line-height: 1.2;
+    }
+
+    .choice-number {
+      color: var(--dm-slate);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      margin-top: clamp(28px, 5vw, 44px);
+    }
+
+    .button {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: center;
+      min-height: 51px;
+      padding: 14px 20px;
+      color: var(--dm-black);
+      text-decoration: none;
+      border: 2px solid var(--dm-black);
+      border-radius: var(--dm-radius-pill);
+      background: var(--dm-white);
+      transition:
+        transform 180ms ease,
+        box-shadow 180ms ease,
+        background 180ms ease;
+    }
+
+    .button:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: 5px 5px 0 var(--dm-black);
+    }
+
+    .button--primary {
+      color: var(--dm-white);
+      background: var(--dm-black);
+    }
+
+    .button--primary:hover {
+      color: var(--dm-black);
+      background: var(--dm-green);
+    }
+
+    .button--secondary {
+      background: var(--dm-pink);
+    }
+
+    .button--secondary:hover {
+      background: var(--dm-coral);
+    }
+
+    .button:disabled {
+      cursor: not-allowed;
+      color: #777777;
+      border-color: #777777;
+      background: #E7E5E0;
+      box-shadow: none;
+      transform: none;
+    }
+
+    .results-list {
+      display: grid;
+      gap: 28px;
+      margin-top: 34px;
+    }
+
+    .result-card {
+      display: grid;
+      grid-template-columns: minmax(260px, 0.85fr) minmax(0, 1.15fr);
+      overflow: hidden;
+      border: 2px solid var(--dm-black);
+      border-radius: var(--dm-radius-large);
+      background: var(--dm-white);
+      animation: dm-slide-up 480ms ease both;
+      animation-delay: var(--delay, 0ms);
+    }
+
+    .result-card.is-top {
+      border-top: 10px solid var(--dm-coral);
+    }
+
+    .result-visual {
+      position: relative;
+      min-height: 360px;
+      overflow: hidden;
+      background: var(--dm-white);
+    }
+
+    .result-visual img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      object-fit: cover;
+      background: transparent;
+    }
+
+    .billing-models {
+      display: grid;
+      gap: 9px;
+      margin: 0 0 24px;
+      padding: 15px 16px;
+      border: 2px solid var(--dm-black);
+      border-radius: var(--dm-radius-medium);
+      background: var(--dm-blue);
+    }
+
+    .billing-models__label {
+      margin: 0;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+
+    .billing-models__list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .billing-models__item {
+      display: inline-flex;
+      align-items: center;
+      min-height: 30px;
+      padding: 6px 11px;
+      border: 2px solid var(--dm-black);
+      border-radius: var(--dm-radius-pill);
+      background: var(--dm-white);
+      font-size: 0.8rem;
+      line-height: 1;
+    }
+
+    .result-content {
+      padding: clamp(24px, 4vw, 44px);
+    }
+
+    .result-content h2 {
+      margin: 8px 0 20px;
+      font-size: clamp(1.7rem, 3vw, 2.75rem);
+      line-height: 1;
+      letter-spacing: -0.045em;
+    }
+
+    .description {
+      display: grid;
+      gap: 15px;
+    }
+
+    .description p {
+      margin: 0;
+      font-size: 0.98rem;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .link-button {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      justify-content: center;
+      min-height: 47px;
+      padding: 12px 16px;
+      color: var(--dm-black);
+      text-decoration: none;
+      border: 2px solid var(--dm-black);
+      border-radius: var(--dm-radius-pill);
+      transition:
+        transform 180ms ease,
+        box-shadow 180ms ease,
+        background 180ms ease;
+    }
+
+    .link-button:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: 5px 5px 0 var(--dm-black);
+    }
+
+    .link-button--preview {
+      background: var(--dm-coral);
+    }
+
+    .link-button--specs {
+      background: var(--dm-blue);
+    }
+
+    .contact-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: center;
+      margin-top: 36px;
+      padding: clamp(24px, 5vw, 48px);
+      border: 2px solid var(--dm-black);
+      border-radius: var(--dm-radius-large);
+      background: var(--dm-green);
+    }
+
+    .contact-card h2 {
+      max-width: 700px;
+      margin: 8px 0 12px;
+      font-size: clamp(1.7rem, 3vw, 3rem);
+      line-height: 1;
+      letter-spacing: -0.045em;
+    }
+
+    .contact-card p {
+      max-width: 700px;
+      margin: 0;
+    }
+
+    .contact-card .button {
+      white-space: nowrap;
+    }
+
+    .empty-state {
+      margin-top: 30px;
+      padding: 32px;
+      border: 2px solid var(--dm-black);
+      border-radius: var(--dm-radius-large);
+      background: var(--dm-pink);
+    }
+
+    .empty-state h2 {
+      margin: 0 0 8px;
+      font-size: 1.8rem;
+    }
+
+    @keyframes dm-slide-up {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 760px) {
+      .topbar {
+        grid-template-columns: 1fr;
+      }
+
+      .result-card {
+        grid-template-columns: 1fr;
+      }
+
+      .result-visual,
+      .result-visual img {
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+      }
+
+      .contact-card {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .finder {
+        padding: 16px;
+      }
+
+      .brand-divider {
+        display: none;
+      }
+
+      .brand-area {
+        justify-content: space-between;
+      }
+
+      .answer-option {
+        grid-template-columns: 25px minmax(0, 1fr);
+      }
+
+      .choice-number {
+        display: none;
+      }
+
+      .actions {
+        align-items: stretch;
+        flex-direction: column-reverse;
+      }
+
+      .actions .button,
+      .contact-card .button {
+        width: 100%;
+      }
+
+      .question-panel,
+      .results-hero {
+        box-shadow: 6px 6px 0 var(--dm-pink);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
+  `;
+
+  class DMProductFinder extends HTMLElement {
+    constructor() {
+      super();
+      this.root = this.attachShadow({ mode: "open" });
+      this.currentIndex = 0;
+      this.answers = {};
+      this.initialized = false;
+    }
+
+    connectedCallback() {
+      if (this.initialized) return;
+
+      this.initialized = true;
+      this.logoSrc =
+        (this.getAttribute("logo-src") || "").trim() || DEFAULT_LOGO_SRC;
+      this.contactEmail = this.getAttribute("contact-email") || "sales@definemedia";
+
+      this.renderQuestion();
+    }
+
+    selectedIds(question) {
+      const answer = this.answers[question.id];
+
+      if (question.multiple) {
+        return Array.isArray(answer) ? answer : [];
+      }
+
+      return answer ? [answer] : [];
+    }
+
+    renderHeader(currentStep) {
+      const progress = Math.round((currentStep / QUESTIONS.length) * 100);
+
+      const steps = QUESTIONS.map((question, index) => {
+        const step = index + 1;
+        const className =
+          step < currentStep ? "is-done" : step === currentStep ? "is-current" : "";
+
+        return `
+          <span class="step ${className}" ${step === currentStep ? 'aria-current="step"' : ""}>
+            ${step}
+          </span>
+        `;
+      }).join("");
+
+      return `
+        <header class="topbar">
+          <div class="brand-area">
+            <img
+              class="brand-logo"
+              src="${escapeHTML(this.logoSrc)}"
+              alt="define media"
+              width="196"
+              height="44"
+              decoding="async"
+            >
+            <span class="brand-divider" aria-hidden="true"></span>
+            <p class="brand-label">Produktfinder</p>
+          </div>
+
+          <div class="progress-area">
+            <div class="progress-meta">
+              <span class="progress-label">Fortschritt</span>
+              <span class="progress-label">Schritt ${currentStep} / ${QUESTIONS.length}</span>
+            </div>
+
+            <div
+              class="progress-track"
+              role="progressbar"
+              aria-valuemin="1"
+              aria-valuemax="${QUESTIONS.length}"
+              aria-valuenow="${currentStep}"
+              aria-label="Fortschritt: Schritt ${currentStep} von ${QUESTIONS.length}"
+            >
+              <span class="progress-value" style="width: ${progress}%"></span>
+            </div>
+
+            <div class="step-list" aria-hidden="true">
+              ${steps}
+            </div>
+          </div>
+        </header>
+      `;
+    }
+
+    setMarkup(content) {
+      this.root.innerHTML = `<style>${styles}</style>${content}`;
+    }
+
+    renderQuestion() {
+      const question = QUESTIONS[this.currentIndex];
+      const selected = this.selectedIds(question);
+      const isFinalQuestion = this.currentIndex === QUESTIONS.length - 1;
+      const selectionHint = question.multiple
+        ? "Mehrfachauswahl möglich"
+        : "Bitte wählen Sie eine Antwort.";
+
+      const answerMarkup = question.answers
+        .map((answer, index) => {
+          const isSelected = selected.includes(answer.id);
+
+          return `
+            <button
+              class="answer-option ${question.multiple ? "is-multiple" : ""}"
+              type="button"
+              role="${question.multiple ? "checkbox" : "radio"}"
+              aria-checked="${isSelected}"
+              data-answer="${answer.id}"
+            >
+              <span class="choice-mark" aria-hidden="true"></span>
+              <span class="choice-text">${escapeHTML(answer.label)}</span>
+              <span class="choice-number">${String(index + 1).padStart(2, "0")}</span>
+            </button>
+          `;
+        })
+        .join("");
+
+      this.setMarkup(`
+        <main class="finder">
+          ${this.renderHeader(this.currentIndex + 1)}
+
+          <section class="question-panel" aria-live="polite">
+            <p class="eyebrow">Frage ${this.currentIndex + 1}</p>
+            <h1>${escapeHTML(question.text)}</h1>
+            <p class="intro-copy">${selectionHint}</p>
+
+            <div
+              class="answer-list"
+              role="${question.multiple ? "group" : "radiogroup"}"
+              aria-label="${escapeHTML(question.text)}"
+            >
+              ${answerMarkup}
+            </div>
+
+            <div class="actions">
+              ${
+                this.currentIndex > 0
+                  ? `<button class="button button--secondary" type="button" data-action="back">← Zurück</button>`
+                  : `<span aria-hidden="true"></span>`
+              }
+
+              <button
+                class="button button--primary"
+                type="button"
+                data-action="next"
+                ${selected.length ? "" : "disabled"}
+              >
+                ${isFinalQuestion ? "Ergebnis ansehen" : "Weiter"}
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </section>
+        </main>
+      `);
+
+      this.root.querySelectorAll("[data-answer]").forEach((button) => {
+        button.addEventListener("click", () => {
+          this.selectAnswer(question, button.dataset.answer);
+        });
+      });
+
+      const backButton = this.root.querySelector("[data-action='back']");
+      const nextButton = this.root.querySelector("[data-action='next']");
+
+      if (backButton) {
+        backButton.addEventListener("click", () => {
+          this.currentIndex -= 1;
+          this.renderQuestion();
+          this.scrollToFinder();
+        });
+      }
+
+      nextButton.addEventListener("click", () => {
+        if (!this.selectedIds(question).length) return;
+
+        if (isFinalQuestion) {
+          this.renderResults();
+          this.scrollToFinder();
+          return;
+        }
+
+        this.currentIndex += 1;
+        this.renderQuestion();
+        this.scrollToFinder();
+      });
+    }
+
+    selectAnswer(question, answerId) {
+      if (question.multiple) {
+        const selected = new Set(this.selectedIds(question));
+
+        if (selected.has(answerId)) {
+          selected.delete(answerId);
+        } else {
+          selected.add(answerId);
+        }
+
+        this.answers[question.id] = [...selected];
+      } else {
+        this.answers[question.id] = answerId;
+      }
+
+      this.renderQuestion();
+    }
+
+    calculateResults() {
+      const candidates = PRODUCTS.map((product, order) => ({
+        ...product,
+        order,
+        score: 0,
+        matches: {}
+      }));
+
+      const candidateById = new Map(
+        candidates.map((candidate) => [candidate.id, candidate])
+      );
+
+      const excluded = new Set();
+
+      QUESTIONS.forEach((question) => {
+        this.selectedIds(question).forEach((answerId) => {
+          const answer = question.answers.find((item) => item.id === answerId);
+
+          if (!answer) return;
+
+          answer.products.forEach((productId) => {
+            const candidate = candidateById.get(productId);
+
+            if (!candidate) return;
+
+            candidate.score += QUESTION_WEIGHTS[question.id] || 1;
+            candidate.matches[question.id] =
+              (candidate.matches[question.id] || 0) + 1;
+          });
+
+          (answer.exclude || []).forEach((productId) => excluded.add(productId));
+
+          if (answer.only) {
+            PRODUCT_IDS.forEach((productId) => {
+              if (!answer.only.includes(productId)) {
+                excluded.add(productId);
+              }
+            });
+          }
+        });
+      });
+
+      const compareCandidates = (a, b) => {
+        if (b.score !== a.score) return b.score - a.score;
+
+        for (const questionId of ["Q4", "Q3", "Q2", "Q1"]) {
+          const difference =
+            (b.matches[questionId] || 0) - (a.matches[questionId] || 0);
+
+          if (difference !== 0) return difference;
+        }
+
+        return a.order - b.order;
+      };
+
+      const allowed = candidates
+        .filter((candidate) => !excluded.has(candidate.id))
+        .sort(compareCandidates);
+
+      const matched = allowed.filter((candidate) => candidate.score > 0);
+
+      return (matched.length ? matched : allowed).slice(0, 3);
+    }
+
+    createMailto(results) {
+      const subject = "Ich möchte mehr zu einem Werbeformat erfahren";
+      const recommendations = results.length
+        ? results.map((product) => `${product.id} – ${product.name}`).join(", ")
+        : "keine automatische Empfehlung";
+
+      const body = `Hallo define media,
+
+ich möchte mehr zu einem Werbeformat erfahren.
+
+Meine Empfehlungen aus dem Produktfinder:
+${recommendations}`;
+
+      return `mailto:${this.contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
+    renderResultCard(product, index) {
+      const label =
+        index === 0 ? "Beste Übereinstimmung" : "Weitere passende Option";
+
+      const billingModels = Array.isArray(product.billingModels)
+        ? product.billingModels
+        : [];
+
+      const billingModelsMarkup = billingModels
+        .map(
+          (model) =>
+            `<span class="billing-models__item">${escapeHTML(model)}</span>`
+        )
+        .join("");
+
+      return `
+        <article
+          class="result-card ${index === 0 ? "is-top" : ""}"
+          style="--delay: ${index * 80}ms"
+        >
+          <div class="result-visual">
+            <img
+              src="${escapeHTML(product.image)}"
+              alt="Produktgrafik zu ${escapeHTML(product.name)}"
+              loading="${index === 0 ? "eager" : "lazy"}"
+            >
+          </div>
+
+          <div class="result-content">
+            <p class="result-rank">${label}</p>
+            <h2>${escapeHTML(product.name)}</h2>
+
+            ${
+              billingModels.length
+                ? `
+                  <div
+                    class="billing-models"
+                    aria-label="Mögliche Abrechnungsmodelle"
+                  >
+                    <p class="billing-models__label">Abrechnungsmodelle</p>
+                    <div class="billing-models__list">
+                      ${billingModelsMarkup}
+                    </div>
+                  </div>
+                `
+                : ""
+            }
+
+            <div class="description">
+              ${paragraphs(product.description)}
+            </div>
+
+            <div class="card-actions">
+              <a
+                class="link-button link-button--preview"
+                href="${escapeHTML(product.preview)}"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Preview öffnen <span aria-hidden="true">↗</span>
+              </a>
+
+              <a
+                class="link-button link-button--specs"
+                href="${escapeHTML(product.specs)}"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Tech Specs <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    renderResults() {
+      const results = this.calculateResults();
+      const mailto = this.createMailto(results);
+
+      const resultIntro =
+        results.length === 1
+          ? "Dieses Format passt am besten zu Ihrer Auswahl."
+          : `Diese ${results.length} Formate passen am besten zu Ihrer Auswahl.`;
+
+      const resultMarkup = results.length
+        ? results.map((product, index) => this.renderResultCard(product, index)).join("")
+        : `
+          <section class="empty-state">
+            <h2>Keine eindeutige Empfehlung</h2>
+            <p>
+              Diese Auswahl enthält sich widersprechende Ausschlüsse.
+              Starten Sie den Produktfinder neu oder kontaktieren Sie unser Sales-Team.
+            </p>
+          </section>
+        `;
+
+      this.setMarkup(`
+        <main class="finder">
+          ${this.renderHeader(QUESTIONS.length)}
+
+          <section class="results-hero">
+            <p class="eyebrow">Ihr Ergebnis</p>
+            <h1>Das sind Ihre passenden Werbeformate.</h1>
+            <p class="intro-copy">${resultIntro}</p>
+
+            <div class="actions">
+              <span aria-hidden="true"></span>
+              <button class="button button--secondary" type="button" data-action="restart">
+                Produktfinder neu starten
+              </button>
+            </div>
+          </section>
+
+          <section class="results-list" aria-label="Ihre Produktempfehlungen">
+            ${resultMarkup}
+          </section>
+
+          <section class="contact-card">
+            <div>
+              <p class="eyebrow">Noch Fragen?</p>
+              <h2>Gemeinsam finden wir das passende Werbeformat.</h2>
+              <p>
+                Unser Sales-Team berät Sie gern zu Einsatzmöglichkeiten,
+                Kampagnenzielen und individuellen Umsetzungen.
+              </p>
+            </div>
+
+            <a class="button button--primary" href="${escapeHTML(mailto)}">
+              Sales kontaktieren
+              <span aria-hidden="true">→</span>
+            </a>
+          </section>
+        </main>
+      `);
+
+      this.root
+        .querySelector("[data-action='restart']")
+        .addEventListener("click", () => {
+          this.answers = {};
+          this.currentIndex = 0;
+          this.renderQuestion();
+          this.scrollToFinder();
+        });
+    }
+
+    scrollToFinder() {
+      const reducedMotion =
+        window.matchMedia &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      window.requestAnimationFrame(() => {
+        this.scrollIntoView({
+          behavior: reducedMotion ? "auto" : "smooth",
+          block: "start"
+        });
+      });
+    }
+  }
+
+  customElements.define("dm-product-finder", DMProductFinder);
+})();
+</script>
